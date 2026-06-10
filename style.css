@@ -1,0 +1,99 @@
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background: #111;
+    color: white;
+}
+
+nav {
+    text-align: center;
+    padding: 20px;
+    background: #000;
+}
+
+nav h2 {
+    color: #00c6ff;
+    margin: 0;
+}
+
+.hero {
+    text-align: center;
+    padding: 100px 20px;
+
+    background:
+        linear-gradient(rgba(0,0,0,0.7), rgba(0,0,0,0.7)),
+        url("https://images.unsplash.com/photo-1606811841689-23dfddce3e95?w=1200");
+
+    background-size: cover;
+    background-position: center;
+}
+
+.hero span {
+    color: #00c6ff;
+    font-weight: bold;
+}
+
+.hero h1 {
+    font-size: 42px;
+    margin: 20px 0;
+}
+
+.hero p {
+    max-width: 600px;
+    margin: auto;
+    color: #ddd;
+}
+
+.btn {
+    display: inline-block;
+    margin-top: 25px;
+    padding: 14px 28px;
+    background: #00c6ff;
+    color: black;
+    text-decoration: none;
+    border-radius: 10px;
+    font-weight: bold;
+}
+
+.servicos {
+    text-align: center;
+    padding: 60px 20px;
+    background: #181818;
+}
+
+.servicos h2 {
+    color: #00c6ff;
+    margin-bottom: 40px;
+}
+
+.card {
+    background: #1c1c1c;
+    padding: 20px;
+    border-radius: 15px;
+    margin-bottom: 20px;
+    border: 1px solid #00c6ff;
+}
+
+.card h3 {
+    color: #00c6ff;
+}
+
+.contato {
+    text-align: center;
+    padding: 60px 20px;
+}
+.numeros{
+    display:flex;
+    justify-content:center;
+    gap:30px;
+    flex-wrap:wrap;
+    padding:50px 20px;
+    background:#151515;
+    text-align:center;
+}
+
+.numeros h3{
+    color:#00c6ff;
+    font-size:32px;
+    margin-bottom:10px;
+}
